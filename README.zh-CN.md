@@ -13,11 +13,11 @@
   · <a href="README.md">English</a>
 </p>
 
-**Oil Git 是一个只读的本地 Git 仓库可视化桌面工具。** 打开项目即可查看当前分支、工作区更改、提交历史和文件差异。你继续在编辑器、终端或 Agent 中使用 Git，Oil Git 会跟随真实仓库的变化更新。
+**DJ Git 是一个只读的本地 Git 仓库可视化桌面工具。** 打开项目即可查看当前分支、工作区更改、提交历史和文件差异。你继续在编辑器、终端或 Agent 中使用 Git，DJ Git 会跟随真实仓库的变化更新。
 
 ## 可以查看什么
 
-| 你想确认           | Oil Git 展示什么                                                    |
+| 你想确认           | DJ Git 展示什么                                                    |
 | ------------------ | ------------------------------------------------------------------- |
 | 当前在哪个分支     | 提交图、父子关系、本地分支、标签与 `HEAD`                           |
 | 项目改了哪些内容   | 按合并冲突、已暂存更改和工作区更改分组的文件                        |
@@ -48,7 +48,7 @@
 
 ## Agent 与 CLI
 
-安装包包含 CLI 和 [Oil Git Agent Skill](skills/oil-git/SKILL.zh-CN.md)。CLI 可以在现有应用窗口打开项目，或输出只读 JSON 快照：
+安装包包含 CLI 和 [DJ Git Agent Skill](skills/oil-git/SKILL.zh-CN.md)。CLI 可以在现有应用窗口打开项目，或输出只读 JSON 快照：
 
 ```sh
 oil-git open . --view changes
@@ -58,11 +58,11 @@ oil-git skill --path
 oil-git --lang zh-CN --help
 ```
 
-可对 CLI 命令使用 `--lang en` 或 `--lang zh-CN` 指定语言；不指定时每次读取环境变量中的区域设置，未设置时使用英文；这与界面中保存的语言偏好独立。`inspect` 只读取本地仓库，不会打开窗口。Skill 随安装包提供，安装 Oil Git 不会修改 Agent 宿主设置。启动器路径和接入方式见 [CLI 使用说明](docs/zh-CN/usage.md#cli-与-ai-agent)。
+可对 CLI 命令使用 `--lang en` 或 `--lang zh-CN` 指定语言；不指定时每次读取环境变量中的区域设置，未设置时使用英文；这与界面中保存的语言偏好独立。`inspect` 只读取本地仓库，不会打开窗口。Skill 随安装包提供，安装 DJ Git 不会修改 Agent 宿主设置。启动器路径和接入方式见 [CLI 使用说明](docs/zh-CN/usage.md#cli-与-ai-agent)。
 
 ## 只读边界
 
-Oil Git 不执行提交、暂存、切换分支、合并、fetch、pull、reset 或撤销，也不修改所观察仓库的文件、暂存区、引用、配置或 LFS 对象库。
+DJ Git 不执行提交、暂存、切换分支、合并、fetch、pull、reset 或撤销，也不修改所观察仓库的文件、暂存区、引用、配置或 LFS 对象库。
 
 - 标准 Git LFS 指针由应用自带的只读过滤器读取。应用展示对象 ID 和大小，不下载文件内容；自定义 LFS 命令与扩展暂不支持。
 - 不运行仓库配置的外部内容过滤器或转换程序。若过滤器阻止安全读取，应用会说明限制。
@@ -72,7 +72,7 @@ Oil Git 不执行提交、暂存、切换分支、合并、fetch、pull、reset 
 
 ## 开发
 
-Oil Git 使用 Tauri 2、React、TypeScript 和 Rust。Rust 通过系统 Git 读取仓库，打包后的应用不启动本地 HTTP 服务。
+DJ Git 使用 Tauri 2、React、TypeScript 和 Rust。Rust 通过系统 Git 读取仓库，打包后的应用不启动本地 HTTP 服务。
 
 ```sh
 npm ci
@@ -81,7 +81,7 @@ npm run desktop
 
 开发需要 Node.js 22、Rust 和当前平台的 Tauri 开发依赖。参阅[开发文档](docs/zh-CN/development.md)和[使用说明](docs/zh-CN/usage.md)，也可阅读英文版[开发文档](docs/development.md)与[使用说明](docs/usage.md)。贡献前请阅读[贡献指南](docs/zh-CN/contributing.md)。
 
-想了解平时怎么让 AI 配合用好分支、PR 和 Worktree，可以参考 Oil Book 里的[《从 0 到 1 学会使用 Git 与 GitHub》](https://book.oiloil.org/articles/git-from-scratch?utm_source=github&utm_medium=referral&utm_campaign=oil-git-readme-zh)。
+想了解平时怎么让 AI 配合用好分支、PR 和 Worktree，可以参考 DJ Book 里的[《从 0 到 1 学会使用 Git 与 GitHub》](https://book.oiloil.org/articles/git-from-scratch?utm_source=github&utm_medium=referral&utm_campaign=oil-git-readme-zh)。
 
 ## 许可证
 

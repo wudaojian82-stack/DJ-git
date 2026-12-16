@@ -2,7 +2,7 @@
 
 ## Product and repository access
 
-- Oil Git is an independent, read-only desktop tool. Read real Git data from the repository selected by the user. Do not add Git write operations, a browser product, or simulated successful data.
+- DJ Git is an independent, read-only desktop tool. Read real Git data from the repository selected by the user. Do not add Git write operations, a browser product, or simulated successful data.
 - Viewing must not change observed files, the index, refs, configuration, or the LFS object store. Do not download content or invoke external repository converters. Use the bundled read-only filter for standard LFS. Tests use independent temporary repositories.
 - Discover changes through Git rather than scanning all working-directory file contents. Bound diff memory and label truncated output.
 - Child-process timeouts observe only the Child started by that request. Do not register a global SIGCHLD handler.

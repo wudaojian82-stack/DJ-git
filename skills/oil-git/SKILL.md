@@ -8,7 +8,7 @@ metadata:
 
 # Oil Git
 
-This Skill requires the local Oil Git desktop app, system Git, and permission to run local commands.
+This Skill requires the local DJ Git desktop app, system Git, and permission to run local commands.
 
 Determine which local project the user means from the current workspace or a path they gave you. Ask only if there are multiple plausible projects and context does not resolve the choice.
 
